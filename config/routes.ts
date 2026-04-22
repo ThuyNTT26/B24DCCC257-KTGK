@@ -38,24 +38,17 @@
 	},
 
 	// DANH MUC HE THONG
-	// {
-	// 	name: 'DanhMuc',
-	// 	path: '/danh-muc',
-	// 	icon: 'copy',
-	// 	routes: [
-	// 		{
-	// 			name: 'ChucVu',
-	// 			path: 'chuc-vu',
-	// 			component: './DanhMuc/ChucVu',
-	// 		},
-	// 	],
-	// },
-
+	{
+        path: '/employee',
+        name: 'employee',
+        icon: 'UserOutlined',
+        component: './employee',
+      },
 	{
 		path: '/notification',
 		routes: [
 			{
-				path: './subscribe',
+				path: './notification/subscribe',
 				exact: true,
 				component: './ThongBao/Subscribe',
 			},

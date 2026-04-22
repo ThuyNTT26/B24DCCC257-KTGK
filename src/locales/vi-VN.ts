@@ -5,4 +5,7 @@ export default {
 	'app.copyright.produced': 'RIPT',
 	...menu,
 	...pages,
+	'menu.employee': 'Quản lý nhân viên',
 };
+
+  
